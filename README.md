@@ -6,7 +6,8 @@ E-book Editorial A4 (**50 páginas • 6 Módulos • 30 Lições • 6 Estudos 
 - **Landing Page de Vendas (E-book):** [https://cyberexecutive.github.io/ia/ebook.html](https://cyberexecutive.github.io/ia/ebook.html)
 - **Entrada Principal (Redireciona para `/ebook.html` preservando UTMs):** [https://cyberexecutive.github.io/ia/](https://cyberexecutive.github.io/ia/)
 
-💳 **Condição Comercial:**
+💳 **Condição Comercial & Checkout Oficial (Cakto):**
+- **Checkout Oficial:** [https://pay.cakto.com.br/3ba4woh_1467349](https://pay.cakto.com.br/3ba4woh_1467349)
 - **Cartão de Crédito:** R$ 47,00
 - **Pix (20% OFF imediato):** R$ 37,60 *(economia de R$ 9,40)*
 
@@ -43,3 +44,4 @@ Para atualizar o link de checkout ou título final da página de vendas:
 
 ---
 © Cyber Executive — All Solutions. Todos os direitos reservados.
+

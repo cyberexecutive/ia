@@ -47,10 +47,9 @@ PRICE_PIX = "R$ 37,60"
 PRICE_PIX_NUM = "37.60"
 PIX_SAVINGS = "R$ 9,40"
 
-# >>> SUBSTITUIR QUANDO O CHECKOUT E O DOMÍNIO OFICIAL FOREM DEFINIDOS <<<
-CHECKOUT_URL = "#oferta"  # Ex.: "https://pay.cakto.com.br/SEU_LINK_AQUI"
+CHECKOUT_URL = "https://pay.cakto.com.br/3ba4woh_1467349"
 CHECKOUT_IS_EXTERNAL = CHECKOUT_URL.startswith("http")
-GATEWAY_NAME = "checkout oficial"  # Ex.: "checkout oficial da Cakto"
+GATEWAY_NAME = "checkout oficial da Cakto"
 CANONICAL_URL = "https://cyberexecutive.github.io/ia/ebook.html"
 OG_IMAGE_URL = "https://cyberexecutive.github.io/ia/imagens/ebook-preview/og-ebook.png"
 
