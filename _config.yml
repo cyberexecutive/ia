@@ -1,0 +1,14 @@
+# Configuração Jekyll / GitHub Pages — Publicar apenas a Landing Page e ativos públicos
+title: "COMO CRIAR VÍDEOS VIRAIS COM IA"
+lang: pt-BR
+
+exclude:
+  - README.md
+  - .gitignore
+  - .github/
+  - scripts/
+  - ebook/
+  - "*.pdf"
+  - "*.py"
+  - "*.md"
+  - imagens/assinatura-ceo.png

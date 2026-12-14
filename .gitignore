@@ -5,15 +5,30 @@ Desktop.ini
 $RECYCLE.BIN/
 .DS_Store
 
-# Logs e arquivos locais de debug
+# Logs, backups, arquivos compactados e segredos
 *.log
+*.bak
+*.zip
+*.rar
+*.7z
+.env
+.env.*
+*.key
+*.pem
 
-# Python cache
+# Python / Jekyll build cache
 __pycache__/
 *.pyc
+_site/
+.jekyll-cache/
 
-# Proteção do E-book pago (não publicar PDF/HTML completo nem gerador no GitHub Pages público)
+# =============================================================================
+# BLINDAGEM DO E-BOOK PAGO & ATIVOS PRIVADOS (NUNCA PUBLICAR NO GITHUB)
+# =============================================================================
 ebook/
 *.pdf
-scripts/compile_ebook.py
-
+*.epub
+*.mobi
+*.docx
+scripts/
+imagens/assinatura-ceo.png
