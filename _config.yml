@@ -6,9 +6,11 @@ exclude:
   - README.md
   - .gitignore
   - .github/
+  - .agents/
   - scripts/
   - ebook/
   - "*.pdf"
   - "*.py"
   - "*.md"
   - imagens/assinatura-ceo.png
+
