@@ -1,0 +1,19 @@
+# Arquivos de sistema e temporários
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.DS_Store
+
+# Logs e arquivos locais de debug
+*.log
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Proteção do E-book pago (não publicar PDF/HTML completo nem gerador no GitHub Pages público)
+ebook/
+*.pdf
+scripts/compile_ebook.py
+
